@@ -1,0 +1,12 @@
+{
+  "name": "网络安全事件研判专家系统",
+  "short_name": "SOC 研判专家",
+  "description": "SOC 分析师助手 · 威胁研判 / 处置建议 / 推理轨迹",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#110d1c",
+  "theme_color": "#ff8a5c",
+  "lang": "zh-CN",
+  "icons": []
+}
